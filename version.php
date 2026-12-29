@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_coursetocal';
-$plugin->version   = 2025082800;
+$plugin->version   = 2026122800;
 $plugin->requires  = 2022041900;
-$plugin->release   = 'v4.0';
+$plugin->release   = 'v4.0.1';
 $plugin->maturity  = MATURITY_STABLE;

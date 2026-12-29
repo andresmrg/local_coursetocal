@@ -59,7 +59,7 @@ if ($hassiteconfig) {
             )
         );
 
-        $syncurl = new moodle_url('/local/coursetocal/sync.php');
+        $syncurl = new moodle_url('/local/coursetocal/sync.php', ['sesskey' => sesskey()]);
 
         // Button to manually update the plugin.
         $settings->add(
