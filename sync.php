@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Sync file.
+ * Manual sync of course calendar events (site administrators only).
  *
  * @package    local_coursetocal
  * @copyright  2020 LMS DOCTOR
@@ -23,4 +23,9 @@
  */
 
 require(__DIR__ . '/../../config.php');
+
+require_login();
+require_capability('moodle/site:config', context_system::instance());
+require_sesskey();
+
 \local_coursetocal\helper::sync_events();
